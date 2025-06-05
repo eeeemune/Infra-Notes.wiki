@@ -1,1 +1,1 @@
-- Check right sidebar
+- Check '💚 Contents' from right sidebar
