@@ -1,4 +1,5 @@
-## <div style="color: red">💚 Contents</div>
+## <span style="color:red;">💚 Contents</span>
+
 <details>
 <summary><strong>💛 Kubernetes</strong></summary>
 
