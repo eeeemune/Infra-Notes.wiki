@@ -11,13 +11,7 @@
 
 Think of it as:
 > 🧾 A declarative instruction manual for how many copies of your app should run, and how they should be managed over time.
-<details>
-<summary>Description</summary>
 
-- You can read more on the official site here:
-
-    - 🔗 [Kubernetes: Create a Cluster](https://kubernetes.io/docs/tutorials/kubernetes-basics/create-cluster/cluster-intro/)
-    
 ## 💛 Why is it Useful?
 - Makes sure the app is running — **always**
 
