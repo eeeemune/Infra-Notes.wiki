@@ -18,6 +18,11 @@
 </ul>
 </li>
 <li>Perfect for learning, prototyping, or edge devices</li>
+<li><strong>Useful for mid-size deployments</strong>
+<ul>
+<li>And easy to migrate away if we need!</li>
+</ul>
+</li>
 </ul>
 <h2>💛 K3s vs. Kubernetes (K8s)</h2>
 
@@ -40,4 +45,4 @@ Use Case | Production Cloud | Dev / Edge / IoT
 <p>✅ K3s = <strong>Kubernetes made easy</strong></p>
 <p>✅ Great for devs, learners, and edge systems</p>
 <p>✅ Tiny, fast, and full of power 💥</p>
-<!-- notionvc: b571c4d7-a5a4-45f6-9435-268eb8e401d9 -->
+<!-- notionvc: f5b8b908-14a4-4667-9e9d-06f487432996 -->
