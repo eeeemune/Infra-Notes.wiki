@@ -25,7 +25,7 @@
     - **Hard to adopt new technologies** for specific components
     
 ## 💛 Microservices
-`Microservices` architecture** breaks down a monolithic application into smaller**, independent services that:
+`Microservices` architecture **breaks down a monolithic application into smaller**, independent services that:
 - Can be developed, deployed, and scaled independently
 
 - Communicate through well-defined APIs
