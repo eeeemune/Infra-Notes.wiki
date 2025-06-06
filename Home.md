@@ -8,6 +8,7 @@
 - [[Basic] 2. Deploy an App](https://github.com/eeeemune/Infra-Notes/wiki/%5BBasic%5D-2.-Deploy-an-App)
 - [[Basic] 3. Kubernetes Services](https://github.com/eeeemune/Infra-Notes/wiki/%5BBasic%5D-3.-Kubernetes-Services)
 - [What is K3s?](https://github.com/eeeemune/Infra-Notes/wiki/What-is-K3s%3F)
+- [What is Helm?](https://github.com/eeeemune/Infra-Notes/wiki/What-is-Helm%3F)
 
 </details>
 <details>
