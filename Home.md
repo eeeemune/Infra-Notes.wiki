@@ -23,7 +23,6 @@
 <summary><strong>💛 Docker</strong></summary>
 
 - [How to Sign in Docker with AWS SSO](https://github.com/eeeemune/Infra-Notes/wiki/How-to-Sign-in-Docker-with-AWS-SSO)
-- [[Basic] 1. Kubernetes Clusters](https://github.com/eeeemune/Infra-Notes/wiki/%5BBasic%5D-1.-Kubernetes-Clusters)
 - [OCI and Registries](https://github.com/eeeemune/Infra-Notes/wiki/OCI-and-Registries)
 
 </details>
